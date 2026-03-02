@@ -1,0 +1,27 @@
+# Version Control
+.git
+.gitignore
+
+# IDEs
+.idea
+.vscode
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv
+.venv
+
+# Project Specific
+cookie.txt
+*.bak
+downloads/
+.env
+LICENSE
+README.md
+使用文档.md
+
+# Logs
+*.log
